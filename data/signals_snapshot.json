@@ -1,25 +1,25 @@
 {
-  "generated_at": "2026-12-28T23:51:06.566554+00:00",
+  "generated_at": "2026-12-30T20:51:20.161073+00:00",
   "wind": {
-    "value_ms": 18.27,
-    "baseline_ms": 14.55
+    "value_ms": 13.73,
+    "baseline_ms": 14.13
   },
   "solar": {
-    "value_wm2": 0.9,
-    "baseline_wm2": 8.3
+    "value_wm2": 0.7,
+    "baseline_wm2": 7.8
   },
   "demand": {
-    "value_c": 3.5,
-    "baseline_c": 0.9
+    "value_c": 4.0,
+    "baseline_c": 1.1
   },
   "hydro": {
-    "value_mm": 22.5,
+    "value_mm": 22.7,
     "baseline_mm": 34.3,
     "as_of": "2026-12-16T00:00:00"
   },
   "transmission": {
-    "FI->SE1": 1706.7,
-    "SE1->FI": 1877.3,
+    "FI->SE1": 1774.4,
+    "SE1->FI": 1889.7,
     "FI->SE3": 1200.0,
     "SE3->FI": 1200.0,
     "FI->EE": 1016.0,
